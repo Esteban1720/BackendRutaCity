@@ -1,0 +1,20 @@
+GET http://localhost:3000/notes
+
+
+###
+GET http://localhost:3000/notes/1
+
+###
+POST http://localhost:3000/notes
+Content-Type: application/json
+
+{
+    "title": "Note 1",
+    "content": "Texto de mi nota"
+}
+
+###
+PUT http://localhost:3000/notes/1
+
+###
+DELETE http://localhost:3000/notes/1
